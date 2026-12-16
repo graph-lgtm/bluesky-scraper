@@ -1,0 +1,14 @@
+{
+  "profiles": [
+    "bsky.app"
+  ],
+  "profileMode": "posts",
+  "searchQueries": [
+    "web scraping"
+  ],
+  "hashtags": [
+    "opensource"
+  ],
+  "maxItemsPerSource": 50,
+  "maxResults": 150
+}
