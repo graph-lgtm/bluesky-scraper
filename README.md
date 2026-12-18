@@ -80,6 +80,8 @@ One row per post. Fields in the sample: `authorAvatar`, `authorDid`, `authorDisp
 
 [`output.sample.json`](output.sample.json) holds a few real rows from a recent run, with personal fields blanked and long texts shortened.
 
+**Full sample dataset:** [Bluesky posts of 65 news outlets with engagement counts (December 2026)](https://huggingface.co/datasets/wferewrgg/bluesky-news-outlets-posts-2026-12) on Hugging Face: 7,592 posts with link-card titles and like, repost, reply and quote counts, from one `profiles` run of this Actor, with the input in the dataset card.
+
 ## Run it on a schedule
 
 In Apify Console open the Actor, choose **Schedules**, pick the interval and save the input. Add a webhook or an integration (Slack, email, Google Sheets, Make, Zapier, n8n) under **Integrations** to get the new rows where you work. The [Apify integrations docs](https://docs.apify.com/platform/integrations) list the options.
